@@ -1,0 +1,71 @@
+{
+  "n_rows_export": 574,
+  "n_unique_profiles": 121,
+  "n_native_timestamp_rows": 120,
+  "n_reformatted_timestamp_rows": 454,
+  "native_ts_range": [
+    "2026-11-18 09:22:53.927000",
+    "2026-12-08 12:31:30.175000"
+  ],
+  "reformatted_ts_range": [
+    "2026-11-20 21:34:00",
+    "2026-11-27 18:22:00"
+  ],
+  "reformatted_rows_that_copy_a_native_row": 454,
+  "reformatted_rows_copying_first45": 454,
+  "native_rows_unique": true,
+  "N_analytic": 120,
+  "scales": {
+    "PLB": [
+      "c13_explain_helps",
+      "c14_write_better",
+      "c17_unfamiliar_better"
+    ],
+    "AOC": [
+      "c15_fix_ai_errors",
+      "c16_explain_ai_logic",
+      "c21_modify_ai_code"
+    ],
+    "PAD": [
+      "c18_less_confident",
+      "c19_depend_instead",
+      "c20_less_independent_study"
+    ],
+    "IPC": [
+      "d22_develop_alone",
+      "d23_decompose",
+      "d24_find_logic_errors",
+      "d25_justify_decisions",
+      "d26_detect_wrong_ai",
+      "d27_attempt_first",
+      "d28_exam_without_ai"
+    ]
+  },
+  "legend_artifact_per_item": {
+    "d22_develop_alone": 8,
+    "d23_decompose": 8,
+    "d24_find_logic_errors": 10,
+    "d25_justify_decisions": 16,
+    "d26_detect_wrong_ai": 13,
+    "d27_attempt_first": 16,
+    "d28_exam_without_ai": 17
+  },
+  "respondents_with_any_legend": 31,
+  "legend_count_distribution": {
+    "0": 89,
+    "1": 9,
+    "2": 9,
+    "3": 4,
+    "4": 3,
+    "5": 1,
+    "6": 3,
+    "7": 2
+  },
+  "IPC_available_n": 111,
+  "tools_contradiction": 1,
+  "wave_n": {
+    "W1 (18-21 Nov)": 45,
+    "W3 (6-8 Dec, sequential entry)": 39,
+    "W2 (27 Nov-6 Dec am)": 36
+  }
+}

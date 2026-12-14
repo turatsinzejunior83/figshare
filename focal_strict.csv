@@ -1,0 +1,13 @@
+rho,lo,hi,p,n,id,label,x,y,p_holm,q_bh
+0.124,-0.179,0.406,0.367217895079245,55,F1,Benefit–dependence co-occurrence,PLB,PAD,1.0,0.440661474095094
+0.7,0.528,0.818,1.5207217434063736e-08,50,F2,Oversight capacity–independent competence,AOC,IPC,1.8248660920876484e-07,1.8248660920876484e-07
+-0.26,-0.524,0.029,0.06860652556829981,50,F3,Uncomprehended copying–independent competence,copy_uncomprehended,IPC,0.27442610227319925,0.09147536742439975
+-0.589,-0.758,-0.365,2.78643329474433e-06,54,F4,Uncomprehended copying–confidence to defend code,copy_uncomprehended,defend_confidence,3.065076624218763e-05,1.6718599768465983e-05
+0.535,0.285,0.735,3.0954087796542614e-05,54,F5,Uncomprehended copying–unexplainable submissions,copy_uncomprehended,unexplainable_submission,0.0002918172524547422,9.286226338962785e-05
+0.555,0.334,0.721,2.918172524547422e-05,50,F6,Independent-first attempts–independent competence,independent_first,IPC,0.0002918172524547422,9.286226338962785e-05
+0.329,0.07,0.562,0.01524007106139254,54,F7,Independent-first attempts–confidence to defend code,independent_first,defend_confidence,0.0762003553069627,0.02286010659208881
+-0.382,-0.629,-0.107,0.0043113074814705,54,F8,Independent-first attempts–unexplainable submissions,independent_first,unexplainable_submission,0.0301791523702935,0.008622614962941
+-0.016,-0.313,0.278,0.9129073737895621,50,F9,Use frequency–independent competence,frequency,IPC,1.0,0.9129073737895621
+0.335,0.064,0.581,0.012470144253338426,55,F10,Use frequency–perceived dependence,frequency,PAD,0.07482086552003056,0.021377390148580158
+0.101,-0.186,0.382,0.46578475863292346,54,F11,Use frequency–unexplainable submissions,frequency,unexplainable_submission,1.0,0.5081288275995529
+-0.397,-0.647,-0.11,0.0032141164970599548,53,F12,Confidence to defend–unexplainable submissions,defend_confidence,unexplainable_submission,0.025712931976479638,0.007713879592943891

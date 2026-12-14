@@ -1,0 +1,354 @@
+{
+ "n_answered_q45": 44,
+ "n_answered_rec": 44,
+ "n_q44": 42,
+ "n_q46": 43,
+ "stance": {
+  "Better programmer": [
+   23,
+   44,
+   52.3,
+   37.9,
+   66.2
+  ],
+  "More dependent": [
+   9,
+   44,
+   20.5,
+   11.2,
+   34.5
+  ],
+  "Both": [
+   7,
+   44,
+   15.9,
+   7.9,
+   29.4
+  ],
+  "Neither / unclear": [
+   5,
+   44,
+   11.4,
+   5.0,
+   24.0
+  ]
+ },
+ "q45_themes": {
+  "Always-available tutor (concept & error explanation)": [
+   17,
+   44,
+   38.6,
+   25.7,
+   53.4
+  ],
+  "Speed and productivity": [
+   8,
+   44,
+   18.2,
+   9.5,
+   32.0
+  ],
+  "Self-regulatory safeguards (attempt first, verify, study before use)": [
+   10,
+   44,
+   22.7,
+   12.8,
+   37.0
+  ],
+  "Erosion of productive struggle and resilience": [
+   8,
+   44,
+   18.2,
+   9.5,
+   32.0
+  ],
+  "Opacity and illusion of competence": [
+   4,
+   44,
+   9.1,
+   3.6,
+   21.2
+  ],
+  "Affective dependence and lost confidence": [
+   2,
+   44,
+   4.5,
+   1.3,
+   15.1
+  ],
+  "Displaced creativity and ideation": [
+   3,
+   44,
+   6.8,
+   2.3,
+   18.2
+  ]
+ },
+ "recommendations": {
+  "Assessment that requires demonstrated understanding (oral defence, live/practical exams, supervised work)": [
+   18,
+   44,
+   40.9,
+   27.7,
+   55.6
+  ],
+  "Regulated, guided use rather than prohibition": [
+   21,
+   44,
+   47.7,
+   33.8,
+   62.1
+  ],
+  "AI literacy and critical evaluation of AI output": [
+   14,
+   44,
+   31.8,
+   20.0,
+   46.6
+  ],
+  "Fundamentals-first sequencing": [
+   8,
+   44,
+   18.2,
+   9.5,
+   32.0
+  ],
+  "More instructional time, modelling and learning resources": [
+   10,
+   44,
+   22.7,
+   12.8,
+   37.0
+  ],
+  "Authentic, higher-order tasks (critical thinking, complex projects)": [
+   8,
+   44,
+   18.2,
+   9.5,
+   32.0
+  ],
+  "Restriction, detection or prohibition": [
+   7,
+   44,
+   15.9,
+   7.9,
+   29.4
+  ],
+  "Low-stakes, mistake-tolerant practice": [
+   2,
+   44,
+   4.5,
+   1.3,
+   15.1
+  ],
+  "Process evidence and AI-use disclosure": [
+   2,
+   44,
+   4.5,
+   1.3,
+   15.1
+  ]
+ },
+ "joint_display": {
+  "Better programmer": {
+   "PLB": 4.03,
+   "PAD": 3.39,
+   "IPC": 3.65,
+   "AOC": 3.81,
+   "copy_uncomprehended": 2.48,
+   "independent_first": 3.74,
+   "unexplainable_submission": 2.55,
+   "defend_confidence": 3.65,
+   "impact": 3.48,
+   "n": 23
+  },
+  "Both": {
+   "PLB": 4.0,
+   "PAD": 3.67,
+   "IPC": 3.75,
+   "AOC": 3.62,
+   "copy_uncomprehended": 2.57,
+   "independent_first": 3.57,
+   "unexplainable_submission": 2.29,
+   "defend_confidence": 3.71,
+   "impact": 3.71,
+   "n": 7
+  },
+  "More dependent": {
+   "PLB": 3.59,
+   "PAD": 3.81,
+   "IPC": 3.78,
+   "AOC": 3.7,
+   "copy_uncomprehended": 2.67,
+   "independent_first": 3.33,
+   "unexplainable_submission": 2.78,
+   "defend_confidence": 3.0,
+   "impact": 2.78,
+   "n": 9
+  },
+  "Neither / unclear": {
+   "PLB": 2.2,
+   "PAD": 1.87,
+   "IPC": 2.79,
+   "AOC": 2.47,
+   "copy_uncomprehended": 2.4,
+   "independent_first": 3.0,
+   "unexplainable_submission": 2.2,
+   "defend_confidence": 2.8,
+   "impact": 3.0,
+   "n": 5
+  }
+ },
+ "convergence_better_vs_dependent": {
+  "PAD": {
+   "better": 3.39,
+   "dependent": 3.81,
+   "p": 0.3629,
+   "r_rb": -0.213,
+   "n": [
+    23,
+    9
+   ]
+  },
+  "PLB": {
+   "better": 4.03,
+   "dependent": 3.59,
+   "p": 0.1567,
+   "r_rb": 0.329,
+   "n": [
+    23,
+    9
+   ]
+  },
+  "IPC": {
+   "better": 3.65,
+   "dependent": 3.78,
+   "p": 0.6464,
+   "r_rb": -0.118,
+   "n": [
+    17,
+    9
+   ]
+  },
+  "impact": {
+   "better": 3.48,
+   "dependent": 2.78,
+   "p": 0.1463,
+   "r_rb": 0.319,
+   "n": [
+    23,
+    9
+   ]
+  },
+  "copy_uncomprehended": {
+   "better": 2.48,
+   "dependent": 2.67,
+   "p": 0.8269,
+   "r_rb": -0.053,
+   "n": [
+    23,
+    9
+   ]
+  },
+  "independent_first": {
+   "better": 3.74,
+   "dependent": 3.33,
+   "p": 0.3367,
+   "r_rb": 0.217,
+   "n": [
+    23,
+    9
+   ]
+  },
+  "unexplainable_submission": {
+   "better": 2.55,
+   "dependent": 2.78,
+   "p": 0.6337,
+   "r_rb": -0.111,
+   "n": [
+    22,
+    9
+   ]
+  },
+  "defend_confidence": {
+   "better": 3.65,
+   "dependent": 3.0,
+   "p": 0.162,
+   "r_rb": 0.326,
+   "n": [
+    23,
+    8
+   ]
+  }
+ },
+ "better_but_PAD_gt3": [
+  "R14",
+  "R15",
+  "R17",
+  "R21",
+  "R24",
+  "R26",
+  "R32",
+  "R33",
+  "R38",
+  "R45",
+  "R46",
+  "R63",
+  "R66"
+ ],
+ "dependent_but_PAD_le3": [
+  "R27",
+  "R28",
+  "R40"
+ ],
+ "safeguard_vs_erosion": {
+  "independent_first": {
+   "safeguard": 3.8,
+   "erosion": 3.38
+  },
+  "copy_uncomprehended": {
+   "safeguard": 2.4,
+   "erosion": 2.5
+  },
+  "PAD": {
+   "safeguard": 3.4,
+   "erosion": 4.0
+  },
+  "IPC": {
+   "safeguard": 3.92,
+   "erosion": 4.07
+  },
+  "defend_confidence": {
+   "safeguard": 3.3,
+   "erosion": 3.57
+  }
+ },
+ "safeguard_n": 10,
+ "erosion_n": 8,
+ "stance_x_typology": {
+  "Ambivalent": {
+   "Better programmer": 11,
+   "Both": 6,
+   "More dependent": 4,
+   "Neither / unclear": 1
+  },
+  "Augmented": {
+   "Better programmer": 9,
+   "Both": 0,
+   "More dependent": 2,
+   "Neither / unclear": 0
+  },
+  "Dependent": {
+   "Better programmer": 2,
+   "Both": 1,
+   "More dependent": 2,
+   "Neither / unclear": 0
+  },
+  "Detached": {
+   "Better programmer": 1,
+   "Both": 0,
+   "More dependent": 1,
+   "Neither / unclear": 4
+  }
+ }
+}

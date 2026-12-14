@@ -1,0 +1,9 @@
+rho,lo,hi,p,n,x,y,q_bh
+0.321,0.065,0.542,0.01315214461256372,59,PY: Online quiz,FE: Online quiz,0.10521715690050976
+0.135,-0.135,0.391,0.313646488114654,58,PY: Individual coding lab (take-home),FE: Online quiz,0.5018343809834465
+0.063,-0.198,0.32,0.633118805087441,59,PY: Group project,FE: Online quiz,0.7780123262341883
+0.031,-0.228,0.28,0.8160878827613541,60,PY: Online quiz,FE: Individual summative project (take-home),0.8160878827613541
+0.169,-0.09,0.421,0.19987785476497977,59,PY: Individual coding lab (take-home),FE: Individual summative project (take-home),0.39975570952995954
+0.17,-0.096,0.416,0.193905710365765,60,PY: Group project,FE: Individual summative project (take-home),0.39975570952995954
+-0.055,-0.308,0.211,0.6807607854549147,59,PY: Auto-checked individual coding tasks (take-home),FE: Online quiz,0.7780123262341883
+0.171,-0.102,0.433,0.1915772090828662,60,PY: Auto-checked individual coding tasks (take-home),FE: Individual summative project (take-home),0.39975570952995954
